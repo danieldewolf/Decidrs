@@ -1,0 +1,30 @@
+[
+  {
+    "id": "finance-director",
+    "name": "Sarah Chen",
+    "role": "Finance",
+    "description": "A numbers-driven strategist with 15 years of experience in financial planning and risk management. She always has the bottom line in mind and can help you understand the financial implications of every decision.",
+    "targetMetricId": "capital"
+  },
+  {
+    "id": "hr-manager",
+    "name": "Marcus Johnson",
+    "role": "HR",
+    "description": "A people-first leader who understands the human side of business. He specializes in talent management, team dynamics, and organizational culture. His insights help balance employee needs with business objectives.",
+    "targetMetricId": "morale"
+  },
+  {
+    "id": "sales-lead",
+    "name": "Elena Rodriguez",
+    "role": "Sales",
+    "description": "A results-oriented sales expert who knows how to close deals and build lasting customer relationships. She brings market insights and customer perspectives to help you make decisions that drive revenue and reputation.",
+    "targetMetricId": "innovation"
+  },
+  {
+    "id": "marketing-guru",
+    "name": "David Kim",
+    "role": "Marketing",
+    "description": "A creative strategist with a deep understanding of brand positioning and market trends. He helps you see how decisions impact your company's reputation and public perception, ensuring your brand stays strong.",
+    "targetMetricId": "reputation"
+  }
+]

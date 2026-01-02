@@ -1,0 +1,177 @@
+[
+  {
+    "id": "1",
+    "title": "Launching a breakthrough product",
+    "company": "Apple",
+    "industry": "Consumer Tech",
+    "difficulty": "Easy",
+    "image": "/images/scenario_1.jpg",
+    "context": "You're about to launch a revolutionary touch-screen phone. The market is dominated by physical keyboards (Blackberry). Carriers demand control. Pricing is the biggest debate.",
+    "question": "How do you position your brand against cheaper competitors?",
+    "options": [
+      {
+        "id": "d1_a",
+        "text": "Position as Premium (High Price, Exclusive)",
+        "archetype": "Trust Play",
+        "riskLevel": "high"
+      },
+      {
+        "id": "d1_b",
+        "text": "Focus on Affordability (Mass Market)",
+        "archetype": "Efficiency Cut",
+        "riskLevel": "low"
+      },
+      {
+        "id": "d1_c",
+        "text": "No clear positioning, just focus on features",
+        "archetype": "Safe Bet",
+        "riskLevel": "low"
+      }
+    ],
+    "realWorld": {
+      "companyName": "Apple",
+      "whatHappened": "Apple chose premium positioning ($499+). They refused to compete on price, focusing entirely on the 'Experience'.",
+      "learningOutcome": "Premium positioning creates long-term brand equity (Reputation) but requires a superior product to justify the 'Apple Tax'."
+    }
+  },
+  {
+    "id": "2",
+    "title": "The Safety Crisis",
+    "company": "Toyota",
+    "industry": "Automotive",
+    "difficulty": "Medium",
+    "image": "/images/scenario_2.jpg",
+    "context": "Reports are flooding in about 'unintended acceleration' in your vehicles. Media is in a frenzy. The board is terrified of the liability costs.",
+    "question": "How do you handle the public relations crisis?",
+    "options": [
+      {
+        "id": "d2_a",
+        "text": "Issue full apology & recall immediately",
+        "archetype": "Trust Play",
+        "riskLevel": "medium"
+      },
+      {
+        "id": "d2_b",
+        "text": "Let customer service handle it quietly",
+        "archetype": "Efficiency Cut",
+        "riskLevel": "high"
+      },
+      {
+        "id": "d2_c",
+        "text": "Shift focus to new product launches",
+        "archetype": "Safe Bet",
+        "riskLevel": "medium"
+      }
+    ],
+    "realWorld": {
+      "companyName": "Toyota",
+      "whatHappened": "Toyota recalled millions of cars and halted production. It cost billions in the short term.",
+      "learningOutcome": "Transparency during a crisis (The PR Shield) hurts Capital immediately but saves the Company in the long run."
+    }
+  },
+  {
+    "id": "3",
+    "title": "The Price War",
+    "company": "Coca-Cola",
+    "industry": "FMCG",
+    "difficulty": "Easy",
+    "image": "/images/scenario_3.jpg",
+    "context": "Pepsi is winning the 'Pepsi Challenge' taste tests. Consumers say they prefer the sweeter taste of the competitor. Your market share is slipping.",
+    "question": "A competitor is winning on product features (taste). Do you change your formula?",
+    "options": [
+      {
+        "id": "d3_a",
+        "text": "Change formula to match competitor (New Coke)",
+        "archetype": "Moonshot",
+        "riskLevel": "high"
+      },
+      {
+        "id": "d3_b",
+        "text": "Focus on Brand/Heritage (Ignore the test)",
+        "archetype": "Trust Play",
+        "riskLevel": "low"
+      },
+      {
+        "id": "d3_c",
+        "text": "Cut costs to lower shelf price",
+        "archetype": "Efficiency Cut",
+        "riskLevel": "medium"
+      }
+    ],
+    "realWorld": {
+      "companyName": "Coca-Cola",
+      "whatHappened": "Coca-Cola launched 'New Coke' to match the sweeter taste. It was a disaster. Users revolted.",
+      "learningOutcome": "Don't solve a Branding problem with a Product fix. Emotional connection (Heritage) is often stronger than 'Performance'."
+    }
+  },
+  {
+    "id": "4",
+    "title": "Scaling Pains",
+    "company": "Amazon",
+    "industry": "E-commerce",
+    "difficulty": "Medium",
+    "image": "/images/scenario_4.jpg",
+    "context": "You are growing 200% YoY. The warehouses are chaos. Packages are late. Customers are screaming.",
+    "question": "Your growth is breaking your operations. How do you fix it?",
+    "options": [
+      {
+        "id": "d4_a",
+        "text": "Invest heavily in Automation/Robots",
+        "archetype": "Moonshot",
+        "riskLevel": "medium"
+      },
+      {
+        "id": "d4_b",
+        "text": "Hire consultants / Manual fixes",
+        "archetype": "Safe Bet",
+        "riskLevel": "low"
+      },
+      {
+        "id": "d4_c",
+        "text": "Reduce product range to simplify",
+        "archetype": "Efficiency Cut",
+        "riskLevel": "low"
+      }
+    ],
+    "realWorld": {
+      "companyName": "Amazon",
+      "whatHappened": "Amazon bought Kiva Systems (Robotics) and automated the fulfillment centers despite the massive cost.",
+      "learningOutcome": "Operational Innovation (Efficiency) is the only way to scale low-margin businesses. Humans don't scale; systems do."
+    }
+  },
+  {
+    "id": "5",
+    "title": "Global Expansion",
+    "company": "Starbucks",
+    "industry": "Retail",
+    "difficulty": "Hard",
+    "image": "/images/scenario_5.jpg",
+    "context": "You are entering China. The culture is different. Local competitors are fierce. You have zero supply chain there.",
+    "question": "Local competitors start a price war. How do you defend your position?",
+    "options": [
+      {
+        "id": "d5_a",
+        "text": "Differentiate on Premium Experience",
+        "archetype": "Trust Play",
+        "riskLevel": "medium"
+      },
+      {
+        "id": "d5_b",
+        "text": "Cut prices aggressively",
+        "archetype": "Efficiency Cut",
+        "riskLevel": "medium"
+      },
+      {
+        "id": "d5_c",
+        "text": "Use subsidies/partnerships to squeeze them",
+        "archetype": "Exploit",
+        "riskLevel": "high"
+      }
+    ],
+    "realWorld": {
+      "companyName": "Starbucks",
+      "whatHappened": "Starbucks bought out their local partners to take full control and maintained high 'Premium' pricing.",
+      "learningOutcome": "Control your brand. Franchising/Partnerships are faster, but owning the store ensures the 'Premium' experience survives."
+    }
+  }
+]
