@@ -3,6 +3,7 @@
 import { Scenario, Advisor, Metric } from '@/types/game';
 import { cn } from '@/lib/utils';
 import { getArchetypeMetricImpact } from '@/lib/gameEngine';
+import Image from 'next/image';
 
 interface ScenarioCardProps {
   scenario: Scenario;
@@ -50,11 +51,13 @@ export default function ScenarioCard({
     <div className="bg-slate-800 rounded-xl shadow-2xl overflow-hidden max-w-4xl mx-auto">
       {/* Image Section */}
       {scenario.image && (
-        <div className="relative w-full h-64 overflow-hidden">
-          <img
+        <div className="relative h-64 w-full overflow-hidden">
+          <Image
             src={scenario.image}
             alt={scenario.title}
-            className="w-full h-64 object-cover"
+            fill
+            className="object-cover"
+            unoptimized
           />
         </div>
       )}

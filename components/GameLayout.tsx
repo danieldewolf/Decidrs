@@ -1,6 +1,6 @@
 'use client';
 
-import { Metric, Scenario, Advisor, Option } from '@/types/game';
+import { Metric, Scenario, Advisor } from '@/types/game';
 import MetricBar from './MetricBar';
 import ScenarioCard from './ScenarioCard';
 import AdvisorChip from './AdvisorChip';
@@ -36,7 +36,7 @@ export default function GameLayout({ advisors, onQuitToMenu }: GameLayoutProps) 
 
   const currentScenario = useMemo(() => {
     return scenarios[currentScenarioIndex] || null;
-  }, [currentScenarioIndex]);
+  }, [scenarios, currentScenarioIndex]);
 
   const metricArray = useMemo(() => Object.values(metrics), [metrics]);
 

@@ -7,6 +7,7 @@ import { getUnlockedScenarios } from '@/lib/storage';
 import scenariosData from '@/data/scenarios.json';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Lock, X } from 'lucide-react';
+import Image from 'next/image';
 
 export default function VaultPage() {
   const router = useRouter();
@@ -67,11 +68,13 @@ export default function VaultPage() {
                   }`}
                 >
                   {scenario.image && (
-                    <div className="relative w-full h-48 overflow-hidden">
-                      <img
+                    <div className="relative h-48 w-full overflow-hidden">
+                      <Image
                         src={scenario.image}
                         alt={scenario.title}
-                        className="w-full h-full object-cover"
+                        fill
+                        className="object-cover"
+                        unoptimized
                       />
                       {!isUnlocked && (
                         <div className="absolute inset-0 bg-slate-900/80 flex items-center justify-center">
